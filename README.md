@@ -16,4 +16,4 @@ A simple AI Agent that analyzes System Prompts and finds security weaknesses, vu
 
 1. Install the required package:
    ```bash
-   pip install ollama
+   pip install -r requirements.txt or uv add -r requirements.txt
